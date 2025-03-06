@@ -1,0 +1,1 @@
+Game logic is basically a big state machine, where different states give you different choices. All this is made with different story nodes, each with their own options.
