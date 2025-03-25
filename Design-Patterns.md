@@ -5,6 +5,7 @@ Since we're likely to have different types of nodes that do different things, ra
 
 
 ### Example code
+```
 class StoryNode {
     id: string;
     text: string;
@@ -37,6 +38,7 @@ class StoryFactory {
         return new ItemNode(id, text, choices, item);
     }
 }
-export { StoryNode, ItemNode, ShopNode, StoryFactory };+
+export { StoryNode, ItemNode, ShopNode, StoryFactory };
+```
 
 
