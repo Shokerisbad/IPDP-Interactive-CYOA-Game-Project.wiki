@@ -5,8 +5,7 @@ Since we're likely to have different types of nodes that do different things, ra
 
 
 ### Example code
-`
-class StoryNode {
+`   class StoryNode {
     id: string;
     text: string;
     choices: { text: string; next: string }[];
