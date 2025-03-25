@@ -5,7 +5,7 @@ It uses the factory for story nodes created as to make sure we always have all t
 
 We use the useState hook from react to make state variables, making it easier to change and set the values.
 Example of useState:
-
+```
 export default function Editor() {
 const [nodes, setNodes] = useState<StoryNode[]>([]);
 const [newNode, setNewNode] = useState({
@@ -17,10 +17,10 @@ item: "",
 itemsForSale: [] as string[],
 });
 const [newChoice, setNewChoice] = useState({ text: "", next: "" });
-
+```
 ### Example of usage of the set Functions:
 
-
+```
 const addChoice = () => {
 if (newChoice.text && newChoice.next) {
 setNewNode((prev) => ({
@@ -29,11 +29,11 @@ choices: [...prev.choices, newChoice],
 }));
 }
 };  
-
+```
 
 ### Example of why it makes it much easier to add nodes to a node array so we can technically write a lot of story and choices in one go:
 
-
+```
 const addNode = () => {
         if (!newNode.id || !newNode.text) return;
         let node: StoryNode;
@@ -47,11 +47,12 @@ const addNode = () => {
         setNodes([...nodes, node]);
         setNewNode({ id: "", text: "", type: "default", choices: [], item: "", itemsForSale: [] }); // Reset form
     }; 
-
+```
 ## saveNodes API
 Of course we also have to be able to save our newly created nodes to the JSON, and this is why the need arose to create a different API to handle this nicely and cleanly.
 
-Code:
+###Code:
+```
 export default function handler(req:NextApiRequest, res:NextApiResponse) {
     if (req.method === 'POST') {
 try {
@@ -72,3 +73,4 @@ choices: node.choices
 // Write back to file
 fs.writeFileSync(filePath, JSON.stringify(storyData, null, 2)); 
 
+```
