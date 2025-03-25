@@ -1,5 +1,5 @@
 # Using Design Patterns
-To help with coding in a team, we've decided to use some design patterns where needed, to make sure that if we needed to implemnet more services, it'd be easy to do so.
+To help with coding in a team, we've decided to use some design patterns where needed, to make sure that if we needed to implement more services, it'd be easy to do so.
 ## Factory Pattern
 Since we're likely to have different types of nodes that do different things, rather than hardcoding it for every each one it's easier to make a factory for the types of nodes we need and makes it easier to add more later on.
 
