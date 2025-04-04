@@ -5,3 +5,6 @@ Next.js is a full-stack framework for React that simplifies routing, server-side
 
 HTML & CSS
 Since the project is a text-based adventure game, we don’t need complex front-end frameworks beyond what Next.js provides. If we encounter that the CSS file becomes unmanageable, SASS might be an option.
+
+Jenkins & Docker
+Docker is installed and confingured on a self-hosted cloud to host virtual machines and a Jenkins environment.
