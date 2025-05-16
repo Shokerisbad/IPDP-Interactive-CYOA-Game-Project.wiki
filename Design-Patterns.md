@@ -41,4 +41,11 @@ class StoryFactory {
 export { StoryNode, ItemNode, ShopNode, StoryFactory };
 ```
 
+## State Pattern
+
+## Module Pattern
+
+## Observer Pattern (conceptually)
+
+
 
